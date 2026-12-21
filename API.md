@@ -3,8 +3,16 @@
 建议导入名为 `collections_bag`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-count_key(input, options) -> Result
-bag_diagnostic(error) -> Diagnostic
+count_key(b, key) -> i64
+contains(b, key) -> bool
+unique_count(b) -> i64
+is_empty(b) -> bool
+add(b, key, amount) -> i64
+take(b, key, amount) -> i64
+remove_all(b, key) -> i64
+clear(b)
+each_count(b) { key, value => ... }
+bag_diagnostic(rc) -> const u8[:]
 ```
 
 | 契约 | 含义 |
